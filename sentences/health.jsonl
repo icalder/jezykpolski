@@ -7,3 +7,4 @@
 {"polish":"On nagle pobladł","english":"He suddenly turned pale","verbs":[{"infinitive":"pobladnąć","translation":"to turn pale","perfective":true}]}
 {"polish":"Muszę zmienić swoje złe nawyki (NB swoje = moje here)","english":"I have to change my bad habits","verbs":[{"infinitive":"musieć","translation":"to have to/must","perfective":false},{"infinitive":"zmienić","translation":"to change","perfective":true}]}
 {"polish":"Idę do przychodni.","english":"I am going to the clinic.","verbs":[{"infinitive":"iść","translation":"to go","perfective":false}]}
+{"polish":"Trzeba regularnie odpoczywać i dbać o siebie.","english":"One needs to rest regularly and take care of oneself.","verbs":[{"infinitive":"odpoczywać","translation":"to rest","perfective":false},{"infinitive":"dbać","translation":"to care for / look after","perfective":false}]}

@@ -32,3 +32,6 @@
 {"polish":"To jest znak.","english":"This is a sign.","verbs":[{"infinitive":"być","translation":"to be","perfective":false}]}
 {"polish":"Czekam na potwierdzenie rezerwacji.","english":"I'm waiting for the booking confirmation.","verbs":[{"infinitive":"czekać","translation":"to wait","perfective":false}]}
 {"polish":"Hotel znajduje się naprzeciwko parku.","english":"The hotel is located opposite the park.","verbs":[{"infinitive":"znajdować się","translation":"to be located","perfective":false}]}
+{"polish":"Pociąg zwykle dociera na stację o czasie.","english":"The train usually arrives at the station on time.","verbs":[{"infinitive":"docierać","translation":"to arrive/reach","perfective":false}]}
+{"polish":"Czy możesz wskazać mi drogę do centrum?","english":"Can you point out the way to the city center for me?","verbs":[{"infinitive":"móc","translation":"to be able to / can","perfective":false},{"infinitive":"wskazać","translation":"to point out / indicate","perfective":true}]}
+{"polish":"Poczta znajduje się tuż za rogiem.","english":"The post office is located just around the corner.","verbs":[{"infinitive":"znajdować się","translation":"to be located","perfective":false}]}

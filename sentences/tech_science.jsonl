@@ -12,3 +12,4 @@
 {"polish":"Urządzenie zostało odłączone od źródła zasilania.","english":"The device was disconnected from the power source.","verbs":[{"infinitive":"zostać","translation":"to become/be","perfective":true},{"infinitive":"odłączyć","translation":"to disconnect","perfective":true}]}
 {"polish":"Musisz usunąć te pliki.","english":"You must delete these files.","verbs":[{"infinitive":"usunąć","translation":"to delete","perfective":true},{"infinitive":"musieć","translation":"to have to/must","perfective":false}]}
 {"polish":"Chcę połączyć te dwa kable.","english":"I want to connect these two cables.","verbs":[{"infinitive":"połączyć","translation":"to connect","perfective":true},{"infinitive":"chcieć","translation":"to want","perfective":false}]}
+{"polish":"Bateria w moim telefonie jest całkowicie rozładowana.","english":"The battery in my phone is completely drained.","verbs":[{"infinitive":"być","translation":"to be","perfective":false}]}

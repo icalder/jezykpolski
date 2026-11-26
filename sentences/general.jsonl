@@ -83,3 +83,9 @@
 {"polish":"Bez wahania powiedział tak.","english":"He said yes without hesitation.","verbs":[{"infinitive":"powiedzieć","translation":"to say/tell","perfective":true}]}
 {"polish":"Nie dotykaj tego.","english":"Don't touch that.","verbs":[{"infinitive":"dotykać","translation":"to touch","perfective":false}]}
 {"polish":"Ten czas szybko minie.","english":"This time will pass quickly.","verbs":[{"infinitive":"minąć","translation":"to pass/pass by","perfective":true}]}
+{"polish":"Jeśli pojawią się problemy, natychmiast daj mi znać.","english":"If problems arise, let me know immediately.","verbs":[{"infinitive":"pojawić się","translation":"to appear/arise","perfective":true},{"infinitive":"dać","translation":"to give","perfective":true},{"infinitive":"znać","translation":"to know","perfective":false}]}
+{"polish":"Zauważyłem wyraźne oznaki poprawy.","english":"I noticed clear signs of improvement.","verbs":[{"infinitive":"zauważyć","translation":"to notice","perfective":true}]}
+{"polish":"Ten obraz w muzeum to prawdziwe dzieło sztuki.","english":"This painting in the museum is a true work of art.","verbs":[{"infinitive":"być","translation":"to be","perfective":false}]}
+{"polish":"Kojarzę tę twarz, ale nie pamiętam jej imienia.","english":"I recognize that face, but I don't remember her name.","verbs":[{"infinitive":"kojarzyć","translation":"to associate/recognize","perfective":false},{"infinitive":"pamiętać","translation":"to remember","perfective":false}]}
+{"polish":"Sala była wypełniona po brzegi ludźmi.","english":"The hall was filled to the brim with people.","verbs":[{"infinitive":"być","translation":"to be","perfective":false}]}
+{"polish":"Coś mnie podkusiło, żeby kupić ten drogi zegarek.","english":"Something tempted me to buy this expensive watch.","verbs":[{"infinitive":"podkusić","translation":"to tempt/entice","perfective":true},{"infinitive":"kupić","translation":"to buy","perfective":true}]}
